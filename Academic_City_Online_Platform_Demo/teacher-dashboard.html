@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Teacher Dashboard | Academic City Online</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<nav>
+  <div class="logo">Academic City Online</div>
+  <div class="nav-links">
+    <span class="badge">Teacher</span>
+    <a href="index.html">Home</a>
+    <a href="login.html">Logout</a>
+  </div>
+</nav>
+
+<div class="dashboard-shell">
+  <aside class="sidebar">
+    <div class="sidebar-title">Teacher Menu</div>
+    <div class="sidebar-nav">
+      <button class="sidebar-link active" data-panel-target="teacher-dashboard">Dashboard</button>
+      <button class="sidebar-link" data-panel-target="teacher-courses">My Courses</button>
+      <button class="sidebar-link" data-panel-target="teacher-grading">Assignments</button>
+      <button class="sidebar-link" data-panel-target="teacher-students">Students</button>
+      <button class="sidebar-link" data-panel-target="teacher-messages">Messages</button>
+    </div>
+  </aside>
+
+  <main class="dashboard-main">
+    <section id="teacher-dashboard" class="panel active">
+      <h1>Welcome, Instructor</h1>
+      <p>This view gives instructors an overview of their teaching responsibilities.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Active Courses</h3>
+          <p><strong>3 courses</strong> this term.</p>
+          <ul style="padding-left:1.1rem;font-size:0.9rem;">
+            <li>Marketing Fundamentals (Level 3)</li>
+            <li>Academic Writing & Study Skills</li>
+            <li>Business Management (Level 5)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Assignments to Grade</h3>
+          <p><strong>12 submissions</strong> awaiting review.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="teacher-courses" class="panel">
+      <h1>My Courses</h1>
+      <div class="grid">
+        <div class="card">
+          <h3>Marketing Fundamentals (Level 3)</h3>
+          <p>60 enrolled students • Weekly live sessions</p>
+        </div>
+        <div class="card">
+          <h3>Academic Writing & Study Skills</h3>
+          <p>45 enrolled students • Asynchronous with office hours</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="teacher-grading" class="panel">
+      <h1>Assignments to Grade</h1>
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Student</th><th>Course</th><th>Assignment</th><th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Maria Lopez</td>
+            <td>Marketing Fundamentals</td>
+            <td>Assignment 2</td>
+            <td><span class="pill pill-warning">Pending</span></td>
+          </tr>
+          <tr>
+            <td>John Kim</td>
+            <td>Academic Writing</td>
+            <td>SOP Draft Review</td>
+            <td><span class="pill pill-info">In Review</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="teacher-students" class="panel">
+      <h1>Students</h1>
+      <p>High-level view of student lists and engagement (demo only).</p>
+      <ul style="padding-left:1.1rem;font-size:0.9rem;">
+        <li>60 students in Marketing Fundamentals</li>
+        <li>45 students in Academic Writing</li>
+      </ul>
+    </section>
+
+    <section id="teacher-messages" class="panel">
+      <h1>Messages</h1>
+      <p>Use this area to send announcements in the full product build.</p>
+      <textarea placeholder="Write an announcement to your students... (demo only)"></textarea>
+      <button class="btn btn-primary btn-small" type="button" style="margin-top:0.5rem;">Send (Demo)</button>
+    </section>
+  </main>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Student Dashboard | Academic City Online</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<nav>
+  <div class="logo">Academic City Online</div>
+  <div class="nav-links">
+    <span class="badge">Student</span>
+    <a href="index.html">Home</a>
+    <a href="login.html">Logout</a>
+  </div>
+</nav>
+
+<div class="dashboard-shell">
+  <aside class="sidebar">
+    <div class="sidebar-title">Student Menu</div>
+    <div class="sidebar-nav">
+      <button class="sidebar-link active" data-panel-target="student-overview">Overview</button>
+      <button class="sidebar-link" data-panel-target="student-courses">My Courses</button>
+      <button class="sidebar-link" data-panel-target="student-assignments">Assignments</button>
+      <button class="sidebar-link" data-panel-target="student-documents">Documents</button>
+      <button class="sidebar-link" data-panel-target="student-profile">Profile</button>
+    </div>
+  </aside>
+
+  <main class="dashboard-main">
+    <section id="student-overview" class="panel active">
+      <h1>Welcome, Student</h1>
+      <p>Here you can see a snapshot of your pathway and current work. This is a static demo for investor presentations.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Current Pathway</h3>
+          <p><strong>Business Management Pathway</strong></p>
+          <p>Level 3 Foundation → Level 4–5 Diploma → Level 6 Top-Up.</p>
+          <p><strong>Progress:</strong> 45% complete</p>
+        </div>
+        <div class="card">
+          <h3>Upcoming Deadlines</h3>
+          <ul style="padding-left:1.1rem;font-size:0.9rem;">
+            <li>Marketing Fundamentals – Assignment 2 (in 5 days)</li>
+            <li>Academic Writing – SOP draft (in 7 days)</li>
+            <li>Mentor meeting – next week</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="student-courses" class="panel">
+      <h1>My Courses</h1>
+      <div class="grid">
+        <div class="card">
+          <h3>Marketing Fundamentals (Level 3)</h3>
+          <p>Status: <span class="pill pill-success">In Progress</span></p>
+          <p>View syllabus, materials and assignments in the LMP content area.</p>
+        </div>
+        <div class="card">
+          <h3>Academic Writing & Study Skills</h3>
+          <p>Status: <span class="pill pill-warning">Starting Soon</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="student-assignments" class="panel">
+      <h1>Assignments</h1>
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Course</th><th>Assignment</th><th>Status</th><th>Due</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Marketing Fundamentals</td>
+            <td>Assignment 2: Market Analysis</td>
+            <td><span class="pill pill-warning">In progress</span></td>
+            <td>25 Nov 2025</td>
+          </tr>
+          <tr>
+            <td>Academic Writing</td>
+            <td>Draft SOP</td>
+            <td><span class="pill pill-info">Not started</span></td>
+            <td>27 Nov 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="student-documents" class="panel">
+      <h1>Documents</h1>
+      <div class="grid">
+        <div class="card">
+          <h3>Resume / CV</h3>
+          <p>Upload or update your CV to be shared with partner universities.</p>
+          <button class="btn btn-outline btn-small" type="button">Upload CV (Demo)</button>
+        </div>
+        <div class="card">
+          <h3>Statement of Purpose</h3>
+          <p>Keep your SOP draft here for feedback and future applications.</p>
+          <textarea placeholder="Write your Statement of Purpose here... (demo only)"></textarea>
+          <button class="btn btn-primary btn-small" type="button">Save Draft (Demo)</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="student-profile" class="panel">
+      <h1>Profile</h1>
+      <div class="grid">
+        <div class="card">
+          <h3>Personal Details</h3>
+          <form>
+            <label>Full Name</label>
+            <input type="text" value="Student Name" />
+            <label>Email</label>
+            <input type="email" value="student@example.com" />
+            <label>Country</label>
+            <input type="text" value="Country" />
+          </form>
+        </div>
+        <div class="card">
+          <h3>Education</h3>
+          <ul style="padding-left:1.1rem;font-size:0.9rem;">
+            <li>High School Diploma – Completed</li>
+            <li>Level 3 Foundation in Business – In Progress</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login | Academic City Online</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="auth-wrapper">
+  <div class="auth-left">
+    <div class="logo" style="margin-bottom:1rem;">Academic City Online</div>
+    <h1>Sign in to your account</h1>
+    <p>Choose your role and use the demo buttons to explore the platform experience for students, teachers and administrators.</p>
+
+    <h3>Demo Roles</h3>
+    <p><strong>Student:</strong> View pathway, courses and assignments.</p>
+    <p><strong>Teacher:</strong> Review courses and marking workflow.</p>
+    <p><strong>Admin:</strong> Manage programs, providers and analytics.</p>
+  </div>
+
+  <div class="auth-right">
+    <div class="auth-card">
+      <h2 style="margin-top:0;">Login (Demo)</h2>
+      <p style="font-size:0.9rem;color:#64748B;">This is a front-end demonstration. No real authentication is performed.</p>
+
+      <label>Email address</label>
+      <input type="email" placeholder="you@example.com" />
+
+      <label>Password</label>
+      <input type="password" placeholder="••••••••" />
+
+      <label>Role</label>
+      <select id="role-select">
+        <option value="student">Student</option>
+        <option value="teacher">Teacher</option>
+        <option value="admin">Admin</option>
+      </select>
+
+      <button class="btn btn-primary" id="login-btn" type="button" style="width:100%;margin-top:0.4rem;">
+        Continue (Demo)
+      </button>
+      <p style="font-size:0.8rem;color:#64748B;margin-top:0.8rem;">
+        You will be redirected to the matching dashboard demo.
+      </p>
+      <p style="font-size:0.8rem;margin-top:1.4rem;"><a href="index.html">← Back to home</a></p>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+<script>
+document.getElementById("login-btn").addEventListener("click", function () {
+  const role = document.getElementById("role-select").value;
+  if (role === "student") window.location.href = "student-dashboard.html";
+  else if (role === "teacher") window.location.href = "teacher-dashboard.html";
+  else window.location.href = "admin-dashboard.html";
+});
+</script>
+
+</body>
+</html>
